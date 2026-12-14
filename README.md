@@ -1,15 +1,16 @@
 # สวัสดี 👋 I'm Meetung.
 
-I joined GitHub in 2021. Back when I put together my 2023 portfolio, I was making games in Unity and Unreal and designing screens in Adobe XD. These days you'll find me building things for students in TypeScript.
+I've been on GitHub since 2021. My early projects were games in Unity and Unreal, websites, and UI designs. These days I spend a lot of my time building things my classmates can actually use.
 
-### What I've been building
+## Sapha · สภานักเรียน
 
-**[Student Congress](https://github.com/MeetungDEV/scsg) · 2026**
+I work with the team behind **[Sapha](https://sgact.org/)**, the student congress website for Saint Gabriel’s College. You can check how your house is doing, book a piano room, or send a song to a friend on SG Radio during lunch. The radio request form is probably the easiest way to explain the kind of software I like making.
 
-Want to send a friend a song on the lunchtime radio? There's a booking form for that. The site also lets students find a club or reserve a piano practice room. I used React, TypeScript and Supabase to bring those things together.
+We built the site with TypeScript, React and TanStack Start. It runs on Cloudflare Workers with D1.
 
-**[My old portfolio](https://github.com/MeetungDEV/PORTFOLIO-WEB) · 2023**
+## A few more things I've made
 
-A little time capsule of my game, web and mobile projects. The site itself is HTML, Bootstrap and JavaScript. Open `index.html` if you want to see what I was into back then.
+- **[Saint Student Party](https://saintstudent.org/)** — A student party website with a wish wall where students can leave ideas, election results, and a chatbot called สมศักดิ์.
+- **[My 2023 portfolio](https://github.com/MeetungDEV/PORTFOLIO-WEB)** — A time capsule from my HTML and Bootstrap days. It includes the Mitzahai website, my Furni furniture UI design, and some early mobile interface work.
 
-I’m keeping one line from my old README. I love a good buffet.
+One detail from my old README still holds up. I love a good buffet.
